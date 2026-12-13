@@ -1,13 +1,33 @@
 {
- "generated_at": "2026-12-12T14:22:15+00:00",
- "count": 744,
- "upcoming": 119,
+ "generated_at": "2026-12-13T12:35:26+00:00",
+ "count": 745,
+ "upcoming": 120,
  "by_source": {
-  "ncrd": 160,
+  "ncrd": 161,
   "ov": 720
  },
  "with_coords": 706,
  "runs": [
+  {
+   "source": "ncrd",
+   "started_at": "2026-12-13T12:24:44+00:00",
+   "finished_at": "2026-12-13T12:35:25+00:00",
+   "fetched": 51,
+   "new_notices": 1,
+   "new_auctions": 1,
+   "errors": 0,
+   "message": null
+  },
+  {
+   "source": "ov",
+   "started_at": "2026-12-13T12:24:43+00:00",
+   "finished_at": "2026-12-13T12:24:44+00:00",
+   "fetched": 1,
+   "new_notices": 0,
+   "new_auctions": 0,
+   "errors": 0,
+   "message": null
+  },
   {
    "source": "ncrd",
    "started_at": "2026-12-12T14:07:36+00:00",
@@ -85,26 +105,6 @@
    "fetched": 1,
    "new_notices": 0,
    "new_auctions": 0,
-   "errors": 0,
-   "message": null
-  },
-  {
-   "source": "ncrd",
-   "started_at": "2026-12-08T10:20:24+00:00",
-   "finished_at": "2026-12-08T10:31:50+00:00",
-   "fetched": 58,
-   "new_notices": 6,
-   "new_auctions": 0,
-   "errors": 0,
-   "message": null
-  },
-  {
-   "source": "ov",
-   "started_at": "2026-12-08T10:20:01+00:00",
-   "finished_at": "2026-12-08T10:20:24+00:00",
-   "fetched": 2072,
-   "new_notices": 3,
-   "new_auctions": 1,
    "errors": 0,
    "message": null
   }
